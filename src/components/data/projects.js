@@ -3,6 +3,7 @@ import gym from "../../assets/img/gym.jpg"
 import ecom from "../../assets/img/ecom.jpg"
 import  energy from '../../assets/img/energytracker.png'
 import cargo from '../../assets/img/cargo.png'
+import finance  from '../../assets/img/finance.png'
 export const projects = [
 {
     id: 1,
@@ -15,12 +16,24 @@ export const projects = [
 
 {
     id:2,
-    img:cargo,
-    title: "CarGo",
-    description: "Cargo is a full-stack car rental web application built using the MERN stack.It allows users to explore available cars, view car details, register and log in to their accounts, and make bookings through a responsive user interface.",
-    tech: ["React.js", "Tailwind css", "Express.js", "Node.js", "MongoDB", "Postman"],
-    live:"https://github.com/UtkarshaGN/Cargo"
+    img:finance,
+    title: "FinanceFlow",
+    description: "Designed a high-fidelity financial management platform featuring interactive dashboards, transaction management and responsive user interfaces.",
+    tech: ["Figma", "UI/UX design"],
+    live:"https://www.figma.com/design/K9Iei0RrAp2BvBMpWD2ecZ/FinanceFlow?node-id=2-292&t=y2HrfhMbINk6aI6F-1"
 },
+
+
+{
+    id:3,
+    img:gym,
+    title: "High Street gym",
+    description: "Developed a full-stack gym management system with React.js, Node.js, and MySQL.Implemented authentication, session booking, and RESTful APIs.Focused on modular, reusable components and responsive UI",
+    tech: ["Node.js", "express.js", "mysql", "React","JavaScript",  "Rest API", "XML"],
+    live: "https://github.com/UtkarshaGN/High-Street"
+    
+},
+
 
 // {
 //     id:3,
@@ -48,16 +61,15 @@ export const projects = [
     tech: ["JavaScript", "Tailwind css", "Express.js", "Node.js", "HTML", "CSS"],
     live:"https://energy-tracker-wbcd.onrender.com"
 },
-
-
 {
     id:5,
-    img:gym,
-    title: "High Street gym",
-    description: "Developed a full-stack gym management system with React.js, Node.js, and MySQL.Implemented authentication, session booking, and RESTful APIs.Focused on modular, reusable components and responsive UI",
-    tech: ["Node.js", "express.js", "mysql", "React","JavaScript",  "Rest API", "XML"],
-    live: "https://github.com/UtkarshaGN/High-Street"
-    
+    img:cargo,
+    title: "CarGo",
+    description: "Cargo is a full-stack car rental web application built using the MERN stack.It allows users to explore available cars, view car details, register and log in to their accounts, and make bookings through a responsive user interface.",
+    tech: ["React.js", "Tailwind css", "Express.js", "Node.js", "MongoDB", "Postman"],
+    live:"https://github.com/UtkarshaGN/Cargo"
 },
+
+
 
 ]
